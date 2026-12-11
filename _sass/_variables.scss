@@ -43,6 +43,11 @@
     --divider-line: 2px solid var(--color-neutral-0);
     --divider-line-inverted: 2px solid var(--color-neutral-900);
 
+    // Semantic component roles (theme variants override these values)
+    --surface-card: transparent;
+    --card-border: none;
+    --card-shadow: none;
+
     //Spacing
     --space-0: 0;
     --space-1: 0.25rem;
@@ -149,9 +154,12 @@ html[data-theme="minimal-neobrutalism"] {
     --miami-blue: #00B5C8;
     --pastel-blue: #A0D8FB;
 
-    // Box Shadow
+    // Theme-level visual roles
     --shadow-header: 0 0.5rem 0 0 var(--pastel-blue);
     --shadow-default: 0.75rem 0.75rem 0 0 var(--miami-blue);
+    --surface-card: var(--color-neutral-0);
+    --card-border: var(--border-default);
+    --card-shadow: var(--shadow-default);
 
     // Poster Font Typeface
     --font-poster: 'Archivo', Verdana, sans-serif;

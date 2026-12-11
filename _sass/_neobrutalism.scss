@@ -159,10 +159,7 @@ html[data-theme="minimal-neobrutalism"] {
             padding-bottom: var(--space-24);
 
             .card {
-                // padding: var(--space-8);
-                border: var(--border-default);
-                background-color: var(--color-neutral-0);
-                box-shadow: var(--shadow-default);
+                // Theme-specific layout only; appearance comes from semantic card roles.
                 gap: 0;
 
                 .lightbox {
